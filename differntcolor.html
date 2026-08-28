@@ -1,0 +1,25 @@
+<html><center>
+    <head>
+        <title>Background Color Change</title>
+        <link rel="icon" href="download.jpg">
+
+    </head>
+
+    <body>
+
+        <button id="btn" style="color: red;">Change Background</button>
+
+        <script>
+            let button = document.getElementById("btn");
+
+                button.addEventListener("click", function() {
+                  let colors = ["red", "blue", "green", "yellow", "pink", "orange"];
+
+                   let random = Math.floor(Math.random() * colors.length);
+
+            document.body.style.backgroundColor = colors[random];
+});
+
+        </script>
+    </body>
+</html></center>
